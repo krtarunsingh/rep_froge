@@ -1,0 +1,14 @@
+.gradle/
+.kotlin/
+.idea/
+local.properties
+/app/src/main/assets/data/profile.local.json
+/docs/emulator-screens.jpg
+*.apk
+*.aab
+*.jks
+*.keystore
+*.p12
+**/build/
+*.iml
+__pycache__/

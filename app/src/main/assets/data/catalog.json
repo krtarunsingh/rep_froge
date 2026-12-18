@@ -1,0 +1,2373 @@
+{
+  "exercises": [
+    {
+      "id": "squat",
+      "name": "Barbell Squat",
+      "primary": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondary": [
+        "Hamstrings",
+        "Core",
+        "Lower back"
+      ],
+      "equipment": "Barbell",
+      "difficulty": "Advanced",
+      "type": "WEIGHTED",
+      "rest": 120,
+      "unit": "reps",
+      "breathing": "Inhale and brace before descending. Exhale as you pass the hardest part of the ascent.",
+      "form": "Let your knees track over your toes at a depth you can control.",
+      "mistake": "Heels lifting, knees collapsing inward, or losing your brace.",
+      "safety": "Set rack safeties just below your working depth.",
+      "steps": [
+        {
+          "number": 1,
+          "asset": "exercises/squat/step_01.webp",
+          "title": "Standing position",
+          "instruction": "Set the bar across your upper traps, grip just outside your shoulders, and stand with your feet about shoulder width apart.",
+          "description": "Barbell Squat, standing position. Set the bar across your upper traps, grip just outside your shoulders, and stand with your feet about shoulder width apart."
+        },
+        {
+          "number": 2,
+          "asset": "exercises/squat/step_02.webp",
+          "title": "Bottom position",
+          "instruction": "Bend your hips and knees together, keeping your whole foot planted. Drive through the floor to stand.",
+          "description": "Barbell Squat, bottom position. Bend your hips and knees together, keeping your whole foot planted. Drive through the floor to stand."
+        }
+      ]
+    },
+    {
+      "id": "leg_press",
+      "name": "Leg Press",
+      "primary": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondary": [
+        "Hamstrings"
+      ],
+      "equipment": "Machine",
+      "difficulty": "Intermediate",
+      "type": "WEIGHTED",
+      "rest": 90,
+      "unit": "reps",
+      "breathing": "Inhale down and exhale as you press.",
+      "form": "Maintain foot contact and keep your knees in line with your toes.",
+      "mistake": "Allowing your hips to lift or snapping the knees straight.",
+      "safety": "Know how to engage the stops before loading the sled.",
+      "steps": [
+        {
+          "number": 1,
+          "asset": "exercises/leg_press/step_01.webp",
+          "title": "Setup",
+          "instruction": "Sit with hips and back against the pad, feet shoulder-width apart on the sled, and release the safeties.",
+          "description": "Leg Press, setup. Sit with hips and back against the pad, feet shoulder-width apart on the sled, and release the safeties."
+        },
+        {
+          "number": 2,
+          "asset": "exercises/leg_press/step_02.webp",
+          "title": "Movement",
+          "instruction": "Lower the sled until your thighs approach your torso without your pelvis rolling. Press through both feet until your knees are nearly straight.",
+          "description": "Leg Press, movement. Lower the sled until your thighs approach your torso without your pelvis rolling. Press through both feet until your knees are nearly straight."
+        }
+      ]
+    },
+    {
+      "id": "leg_extension",
+      "name": "Leg Extension",
+      "primary": [
+        "Quadriceps"
+      ],
+      "secondary": [
+        "Core"
+      ],
+      "equipment": "Machine",
+      "difficulty": "Beginner",
+      "type": "WEIGHTED",
+      "rest": 60,
+      "unit": "reps",
+      "breathing": "Exhale up, inhale down.",
+      "form": "Keep the thighs supported and hold the seat handles.",
+      "mistake": "Kicking or lifting your hips off the seat.",
+      "safety": "Use a comfortable knee range and a controllable load.",
+      "steps": [
+        {
+          "number": 1,
+          "asset": "exercises/leg_extension/step_01.webp",
+          "title": "Setup",
+          "instruction": "Align the machine pivot with your knees and place the roller just above the front of your ankles.",
+          "description": "Leg Extension, setup. Align the machine pivot with your knees and place the roller just above the front of your ankles."
+        },
+        {
+          "number": 2,
+          "asset": "exercises/leg_extension/step_02.webp",
+          "title": "Movement",
+          "instruction": "Straighten your knees smoothly, then lower the roller without letting the stack slam.",
+          "description": "Leg Extension, movement. Straighten your knees smoothly, then lower the roller without letting the stack slam."
+        }
+      ]
+    },
+    {
+      "id": "seated_curl",
+      "name": "Seated Leg Curl",
+      "primary": [
+        "Hamstrings"
+      ],
+      "secondary": [
+        "Calves"
+      ],
+      "equipment": "Machine",
+      "difficulty": "Beginner",
+      "type": "WEIGHTED",
+      "rest": 90,
+      "unit": "reps",
+      "breathing": "Exhale while curling and inhale on return.",
+      "form": "Keep the hips anchored against the seat.",
+      "mistake": "Arching the lower back or bouncing the stack.",
+      "safety": "Check that the thigh pad secures you without pinching.",
+      "steps": [
+        {
+          "number": 1,
+          "asset": "exercises/seated_curl/step_01.webp",
+          "title": "Setup",
+          "instruction": "Line your knees up with the pivot, secure the thigh pad, and place your lower calves on the roller.",
+          "description": "Seated Leg Curl, setup. Line your knees up with the pivot, secure the thigh pad, and place your lower calves on the roller."
+        },
+        {
+          "number": 2,
+          "asset": "exercises/seated_curl/step_02.webp",
+          "title": "Movement",
+          "instruction": "Curl your heels down and back under the seat. Return the roller slowly to the start.",
+          "description": "Seated Leg Curl, movement. Curl your heels down and back under the seat. Return the roller slowly to the start."
+        }
+      ]
+    },
+    {
+      "id": "standing_calf",
+      "name": "Standing Calf Raise",
+      "primary": [
+        "Calves"
+      ],
+      "secondary": [
+        "Grip"
+      ],
+      "equipment": "Machine",
+      "difficulty": "Beginner",
+      "type": "WEIGHTED",
+      "rest": 60,
+      "unit": "reps",
+      "breathing": "Exhale up and inhale down.",
+      "form": "Keep the knees soft and pressure even across the forefoot.",
+      "mistake": "Rolling onto the outside edge of the foot or bouncing.",
+      "safety": "Start with a shallow lowering range if your ankles feel stiff.",
+      "steps": [
+        {
+          "number": 1,
+          "asset": "exercises/standing_calf/step_01.webp",
+          "title": "Setup",
+          "instruction": "Place the balls of your feet on the edge of the platform with heels free. Use shoulder pads or a stable hand support.",
+          "description": "Standing Calf Raise, setup. Place the balls of your feet on the edge of the platform with heels free. Use shoulder pads or a stable hand support."
+        },
+        {
+          "number": 2,
+          "asset": "exercises/standing_calf/step_02.webp",
+          "title": "Movement",
+          "instruction": "Rise through the balls of your feet, pause briefly, then lower your heels under control.",
+          "description": "Standing Calf Raise, movement. Rise through the balls of your feet, pause briefly, then lower your heels under control."
+        }
+      ]
+    },
+    {
+      "id": "crunch",
+      "name": "Cable Crunch",
+      "primary": [
+        "Abs"
+      ],
+      "secondary": [
+        "Obliques",
+        "Core"
+      ],
+      "equipment": "Cable",
+      "difficulty": "Intermediate",
+      "type": "WEIGHTED",
+      "rest": 60,
+      "unit": "reps",
+      "breathing": "Exhale into the curl and inhale on return.",
+      "form": "Move through the trunk and keep the hands fixed beside your head.",
+      "mistake": "Pulling the rope with your arms or sitting back onto your heels.",
+      "safety": "Use a load that does not pull you off balance.",
+      "steps": [
+        {
+          "number": 1,
+          "asset": "exercises/crunch/step_01.webp",
+          "title": "Setup",
+          "instruction": "Kneel under a high pulley and hold the rope beside your temples with hips stacked over knees.",
+          "description": "Cable Crunch, setup. Kneel under a high pulley and hold the rope beside your temples with hips stacked over knees."
+        },
+        {
+          "number": 2,
+          "asset": "exercises/crunch/step_02.webp",
+          "title": "Movement",
+          "instruction": "Curl your ribs toward your pelvis while your hips stay nearly still. Return slowly.",
+          "description": "Cable Crunch, movement. Curl your ribs toward your pelvis while your hips stay nearly still. Return slowly."
+        }
+      ]
+    },
+    {
+      "id": "plank",
+      "name": "Forearm Plank",
+      "primary": [
+        "Core",
+        "Abs"
+      ],
+      "secondary": [
+        "Glutes",
+        "Obliques"
+      ],
+      "equipment": "Mat",
+      "difficulty": "Beginner",
+      "type": "TIMED",
+      "rest": 60,
+      "unit": "sec",
+      "breathing": "Breathe quietly throughout the hold.",
+      "form": "Press forearms into the floor and lightly tighten glutes.",
+      "mistake": "Hips sagging or chin lifting.",
+      "safety": "End the hold as soon as you lose alignment.",
+      "steps": [
+        {
+          "number": 1,
+          "asset": "exercises/plank/step_01.webp",
+          "title": "Forearm setup",
+          "instruction": "Place forearms parallel on the mat with elbows directly under shoulders. Start with knees supported.",
+          "description": "Forearm Plank, forearm setup. Place forearms parallel on the mat with elbows directly under shoulders. Start with knees supported."
+        },
+        {
+          "number": 2,
+          "asset": "exercises/plank/step_02.webp",
+          "title": "Hold the plank",
+          "instruction": "Step both feet back and lift your knees so ears, hips, and ankles form a line. Hold while breathing.",
+          "description": "Forearm Plank, hold the plank. Step both feet back and lift your knees so ears, hips, and ankles form a line. Hold while breathing."
+        }
+      ]
+    },
+    {
+      "id": "bench",
+      "name": "Flat Barbell Bench Press",
+      "primary": [
+        "Chest"
+      ],
+      "secondary": [
+        "Front shoulders",
+        "Triceps"
+      ],
+      "equipment": "Barbell",
+      "difficulty": "Intermediate",
+      "type": "WEIGHTED",
+      "rest": 120,
+      "unit": "reps",
+      "breathing": "Inhale on the way down, exhale as you press past the sticking point.",
+      "form": "Draw your shoulder blades back and maintain a stable wrist over each elbow.",
+      "mistake": "Bouncing off your chest or flaring elbows straight sideways.",
+      "safety": "Use a spotter or correctly placed safety arms.",
+      "steps": [
+        {
+          "number": 1,
+          "asset": "exercises/bench/step_01.webp",
+          "title": "Setup",
+          "instruction": "Lie on a flat bench, feet planted. Grip the bar so forearms are near vertical at the bottom. Lower to mid-to-lower chest.",
+          "description": "Flat Barbell Bench Press, setup. Lie on a flat bench, feet planted. Grip the bar so forearms are near vertical at the bottom. Lower to mid-to-lower chest."
+        },
+        {
+          "number": 2,
+          "asset": "exercises/bench/step_02.webp",
+          "title": "Movement",
+          "instruction": "Press the bar up and slightly back until it is above your shoulders. Keep your hips on the bench.",
+          "description": "Flat Barbell Bench Press, movement. Press the bar up and slightly back until it is above your shoulders. Keep your hips on the bench."
+        }
+      ]
+    },
+    {
+      "id": "incline_db",
+      "name": "Incline Dumbbell Press",
+      "primary": [
+        "Chest",
+        "Front shoulders"
+      ],
+      "secondary": [
+        "Triceps"
+      ],
+      "equipment": "Dumbbell",
+      "difficulty": "Intermediate",
+      "type": "WEIGHTED",
+      "rest": 120,
+      "unit": "reps",
+      "breathing": "Exhale on the press and inhale as you lower.",
+      "form": "Keep wrists stacked above elbows throughout.",
+      "mistake": "Clanging the dumbbells together or arching away from the bench.",
+      "safety": "Use weights you can get into and out of position safely.",
+      "steps": [
+        {
+          "number": 1,
+          "asset": "exercises/incline_db/step_01.webp",
+          "title": "Setup",
+          "instruction": "Set the bench to a low incline, plant your feet, and hold the dumbbells beside your upper chest.",
+          "description": "Incline Dumbbell Press, setup. Set the bench to a low incline, plant your feet, and hold the dumbbells beside your upper chest."
+        },
+        {
+          "number": 2,
+          "asset": "exercises/incline_db/step_02.webp",
+          "title": "Movement",
+          "instruction": "Press the dumbbells upward over the upper chest. Lower slowly until the elbows are near torso level.",
+          "description": "Incline Dumbbell Press, movement. Press the dumbbells upward over the upper chest. Lower slowly until the elbows are near torso level."
+        }
+      ]
+    },
+    {
+      "id": "cable_fly",
+      "name": "Cable Chest Fly",
+      "primary": [
+        "Chest"
+      ],
+      "secondary": [
+        "Front shoulders"
+      ],
+      "equipment": "Cable",
+      "difficulty": "Intermediate",
+      "type": "WEIGHTED",
+      "rest": 60,
+      "unit": "reps",
+      "breathing": "Exhale as the hands meet and inhale as you open.",
+      "form": "Keep ribs stacked over hips and shoulders down.",
+      "mistake": "Turning it into a press or overstretching behind your torso.",
+      "safety": "Limit the opening to a pain-free shoulder range.",
+      "steps": [
+        {
+          "number": 1,
+          "asset": "exercises/cable_fly/step_01.webp",
+          "title": "Setup",
+          "instruction": "Stand in a staggered stance between pulleys set near shoulder height. Hold one handle in each hand, arms open with soft elbows.",
+          "description": "Cable Chest Fly, setup. Stand in a staggered stance between pulleys set near shoulder height. Hold one handle in each hand, arms open with soft elbows."
+        },
+        {
+          "number": 2,
+          "asset": "exercises/cable_fly/step_02.webp",
+          "title": "Movement",
+          "instruction": "Sweep your hands together in front of your sternum while maintaining the elbow bend. Open slowly.",
+          "description": "Cable Chest Fly, movement. Sweep your hands together in front of your sternum while maintaining the elbow bend. Open slowly."
+        }
+      ]
+    },
+    {
+      "id": "shoulder_press",
+      "name": "Seated Dumbbell Shoulder Press",
+      "primary": [
+        "Front shoulders",
+        "Side shoulders"
+      ],
+      "secondary": [
+        "Triceps",
+        "Upper back"
+      ],
+      "equipment": "Dumbbell",
+      "difficulty": "Intermediate",
+      "type": "WEIGHTED",
+      "rest": 120,
+      "unit": "reps",
+      "breathing": "Exhale during the press and inhale as you lower.",
+      "form": "Keep the weights over your wrists and your ribs down.",
+      "mistake": "Overarching the back or letting elbows drift far behind you.",
+      "safety": "If overhead motion is uncomfortable, stop before the painful range.",
+      "steps": [
+        {
+          "number": 1,
+          "asset": "exercises/shoulder_press/step_01.webp",
+          "title": "Setup",
+          "instruction": "Sit against an upright pad with both feet flat. Hold the dumbbells at shoulder height, elbows slightly forward.",
+          "description": "Seated Dumbbell Shoulder Press, setup. Sit against an upright pad with both feet flat. Hold the dumbbells at shoulder height, elbows slightly forward."
+        },
+        {
+          "number": 2,
+          "asset": "exercises/shoulder_press/step_02.webp",
+          "title": "Movement",
+          "instruction": "Press up until your arms are nearly straight, then lower to shoulder height without arching your back.",
+          "description": "Seated Dumbbell Shoulder Press, movement. Press up until your arms are nearly straight, then lower to shoulder height without arching your back."
+        }
+      ]
+    },
+    {
+      "id": "db_lateral",
+      "name": "Dumbbell Lateral Raise",
+      "primary": [
+        "Side shoulders"
+      ],
+      "secondary": [
+        "Traps",
+        "Rear shoulders"
+      ],
+      "equipment": "Dumbbell",
+      "difficulty": "Beginner",
+      "type": "WEIGHTED",
+      "rest": 60,
+      "unit": "reps",
+      "breathing": "Exhale as you lift and inhale as you lower.",
+      "form": "Lead with elbows and keep the thumbs slightly higher than the little fingers.",
+      "mistake": "Shrugging or using the knees to swing weights upward.",
+      "safety": "Choose a light load you can lower slowly.",
+      "steps": [
+        {
+          "number": 1,
+          "asset": "exercises/db_lateral/step_01.webp",
+          "title": "Setup",
+          "instruction": "Stand tall with dumbbells beside thighs and a slight bend in each elbow.",
+          "description": "Dumbbell Lateral Raise, setup. Stand tall with dumbbells beside thighs and a slight bend in each elbow."
+        },
+        {
+          "number": 2,
+          "asset": "exercises/db_lateral/step_02.webp",
+          "title": "Movement",
+          "instruction": "Raise arms out and slightly forward to shoulder height. Lower without swinging.",
+          "description": "Dumbbell Lateral Raise, movement. Raise arms out and slightly forward to shoulder height. Lower without swinging."
+        }
+      ]
+    },
+    {
+      "id": "rope_push",
+      "name": "Rope Triceps Pushdown",
+      "primary": [
+        "Triceps"
+      ],
+      "secondary": [
+        "Forearms"
+      ],
+      "equipment": "Cable",
+      "difficulty": "Beginner",
+      "type": "WEIGHTED",
+      "rest": 60,
+      "unit": "reps",
+      "breathing": "Exhale down and inhale on the return.",
+      "form": "Keep your upper arms fixed and wrists neutral.",
+      "mistake": "Leaning your body over the rope to move the weight.",
+      "safety": "Maintain a stable stance and avoid forceful elbow lockout.",
+      "steps": [
+        {
+          "number": 1,
+          "asset": "exercises/rope_push/step_01.webp",
+          "title": "Setup",
+          "instruction": "Face a high pulley. Grab each end of the rope and pin your upper arms near your sides.",
+          "description": "Rope Triceps Pushdown, setup. Face a high pulley. Grab each end of the rope and pin your upper arms near your sides."
+        },
+        {
+          "number": 2,
+          "asset": "exercises/rope_push/step_02.webp",
+          "title": "Movement",
+          "instruction": "Straighten your elbows and separate the rope ends beside your thighs. Return to a comfortable elbow bend.",
+          "description": "Rope Triceps Pushdown, movement. Straighten your elbows and separate the rope ends beside your thighs. Return to a comfortable elbow bend."
+        }
+      ]
+    },
+    {
+      "id": "overhead_triceps",
+      "name": "Overhead Cable Triceps Extension",
+      "primary": [
+        "Triceps"
+      ],
+      "secondary": [
+        "Core"
+      ],
+      "equipment": "Cable",
+      "difficulty": "Intermediate",
+      "type": "WEIGHTED",
+      "rest": 60,
+      "unit": "reps",
+      "breathing": "Exhale as you extend and inhale as you bend.",
+      "form": "Keep ribs down and elbows from drifting outward.",
+      "mistake": "Using a large back arch or swinging your shoulders.",
+      "safety": "Step away with a manageable load and keep clear of the cable.",
+      "steps": [
+        {
+          "number": 1,
+          "asset": "exercises/overhead_triceps/step_01.webp",
+          "title": "Setup",
+          "instruction": "Face away from the pulley with a split stance and a slight lean. Bring the rope behind your head with elbows pointing forward.",
+          "description": "Overhead Cable Triceps Extension, setup. Face away from the pulley with a split stance and a slight lean. Bring the rope behind your head with elbows pointing forward."
+        },
+        {
+          "number": 2,
+          "asset": "exercises/overhead_triceps/step_02.webp",
+          "title": "Movement",
+          "instruction": "Keep the upper arms near your ears as you straighten your elbows forward and up. Bend slowly on return.",
+          "description": "Overhead Cable Triceps Extension, movement. Keep the upper arms near your ears as you straighten your elbows forward and up. Bend slowly on return."
+        }
+      ]
+    },
+    {
+      "id": "lat_wide",
+      "name": "Wide Grip Lat Pulldown",
+      "primary": [
+        "Lats",
+        "Upper back"
+      ],
+      "secondary": [
+        "Biceps",
+        "Middle back"
+      ],
+      "equipment": "Cable",
+      "difficulty": "Beginner",
+      "type": "WEIGHTED",
+      "rest": 90,
+      "unit": "reps",
+      "breathing": "Exhale down and inhale as you reach.",
+      "form": "Guide the elbows toward your ribs.",
+      "mistake": "Pulling behind the neck or rocking the torso.",
+      "safety": "Keep the grip within a comfortable shoulder range.",
+      "steps": [
+        {
+          "number": 1,
+          "asset": "exercises/lat_wide/step_01.webp",
+          "title": "Setup",
+          "instruction": "Sit under the pad with feet flat. Take an overhand grip slightly wider than shoulders and reach up.",
+          "description": "Wide Grip Lat Pulldown, setup. Sit under the pad with feet flat. Take an overhand grip slightly wider than shoulders and reach up."
+        },
+        {
+          "number": 2,
+          "asset": "exercises/lat_wide/step_02.webp",
+          "title": "Movement",
+          "instruction": "Drive elbows down and pull the bar toward your upper chest with a small backward lean. Return to full reach.",
+          "description": "Wide Grip Lat Pulldown, movement. Drive elbows down and pull the bar toward your upper chest with a small backward lean. Return to full reach."
+        }
+      ]
+    },
+    {
+      "id": "cable_row",
+      "name": "Seated Cable Row",
+      "primary": [
+        "Middle back",
+        "Lats"
+      ],
+      "secondary": [
+        "Biceps",
+        "Rear shoulders"
+      ],
+      "equipment": "Cable",
+      "difficulty": "Beginner",
+      "type": "WEIGHTED",
+      "rest": 90,
+      "unit": "reps",
+      "breathing": "Exhale during the pull and inhale as arms extend.",
+      "form": "Hold your torso steady and let shoulder blades move naturally.",
+      "mistake": "Rocking backward or rounding your lower back.",
+      "safety": "Choose a load you can row without jerking.",
+      "steps": [
+        {
+          "number": 1,
+          "asset": "exercises/cable_row/step_01.webp",
+          "title": "Setup",
+          "instruction": "Brace your feet against the plates with knees softly bent. Hold the low handle with arms extended and sit tall.",
+          "description": "Seated Cable Row, setup. Brace your feet against the plates with knees softly bent. Hold the low handle with arms extended and sit tall."
+        },
+        {
+          "number": 2,
+          "asset": "exercises/cable_row/step_02.webp",
+          "title": "Movement",
+          "instruction": "Pull the handle toward your lower ribs, keeping elbows near your sides. Extend your arms slowly.",
+          "description": "Seated Cable Row, movement. Pull the handle toward your lower ribs, keeping elbows near your sides. Extend your arms slowly."
+        }
+      ]
+    },
+    {
+      "id": "db_row",
+      "name": "Supported Single Arm Dumbbell Row",
+      "primary": [
+        "Lats",
+        "Middle back"
+      ],
+      "secondary": [
+        "Biceps",
+        "Rear shoulders",
+        "Core"
+      ],
+      "equipment": "Dumbbell",
+      "difficulty": "Intermediate",
+      "type": "UNILATERAL",
+      "rest": 120,
+      "unit": "reps per side",
+      "breathing": "Exhale as you row and inhale as you lower.",
+      "form": "Keep shoulders and hips square to the floor.",
+      "mistake": "Rotating to lift the weight or pulling the shoulder toward your ear.",
+      "safety": "Use a stable bench and stop if the support position is uncomfortable.",
+      "steps": [
+        {
+          "number": 1,
+          "asset": "exercises/db_row/step_01.webp",
+          "title": "Setup",
+          "instruction": "Support one hand and knee on a flat bench, plant the opposite foot, and let the dumbbell hang under the working shoulder.",
+          "description": "Supported Single Arm Dumbbell Row, setup. Support one hand and knee on a flat bench, plant the opposite foot, and let the dumbbell hang under the working shoulder."
+        },
+        {
+          "number": 2,
+          "asset": "exercises/db_row/step_02.webp",
+          "title": "Movement",
+          "instruction": "Sweep the working elbow toward your hip without twisting. Lower to a full reach, then repeat on the other side.",
+          "description": "Supported Single Arm Dumbbell Row, movement. Sweep the working elbow toward your hip without twisting. Lower to a full reach, then repeat on the other side."
+        }
+      ]
+    },
+    {
+      "id": "face_pull",
+      "name": "Cable Face Pull",
+      "primary": [
+        "Rear shoulders",
+        "Upper back"
+      ],
+      "secondary": [
+        "Traps",
+        "Middle back"
+      ],
+      "equipment": "Cable",
+      "difficulty": "Intermediate",
+      "type": "WEIGHTED",
+      "rest": 60,
+      "unit": "reps",
+      "breathing": "Exhale as you pull and inhale as you straighten.",
+      "form": "Keep ribs stacked and shoulder blades moving naturally.",
+      "mistake": "Leaning backward or pulling low toward the chest.",
+      "safety": "Use a light load so the pulley does not pull you off balance.",
+      "steps": [
+        {
+          "number": 1,
+          "asset": "exercises/face_pull/step_01.webp",
+          "title": "Setup",
+          "instruction": "Sit on a stable bench facing a pulley set at eye height. Plant both feet and reach forward until the rope is taut.",
+          "description": "Cable Face Pull, setup. Sit on a stable bench facing a pulley set at eye height. Plant both feet and reach forward until the rope is taut."
+        },
+        {
+          "number": 2,
+          "asset": "exercises/face_pull/step_02.webp",
+          "title": "Movement",
+          "instruction": "Pull the rope ends toward your temples, elbows out and hands moving apart. Return smoothly.",
+          "description": "Cable Face Pull, movement. Pull the rope ends toward your temples, elbows out and hands moving apart. Return smoothly."
+        }
+      ]
+    },
+    {
+      "id": "ez_curl",
+      "name": "EZ Bar Biceps Curl",
+      "primary": [
+        "Biceps"
+      ],
+      "secondary": [
+        "Forearms"
+      ],
+      "equipment": "Barbell",
+      "difficulty": "Beginner",
+      "type": "WEIGHTED",
+      "rest": 60,
+      "unit": "reps",
+      "breathing": "Exhale up and inhale down.",
+      "form": "Keep upper arms close to your sides.",
+      "mistake": "Thrusting hips or leaning back as you curl.",
+      "safety": "Use the handle angle that feels natural at the wrists.",
+      "steps": [
+        {
+          "number": 1,
+          "asset": "exercises/ez_curl/step_01.webp",
+          "title": "Setup",
+          "instruction": "Hold the angled bar with palms facing up and slightly inward. Stand tall with the bar in front of your thighs.",
+          "description": "EZ Bar Biceps Curl, setup. Hold the angled bar with palms facing up and slightly inward. Stand tall with the bar in front of your thighs."
+        },
+        {
+          "number": 2,
+          "asset": "exercises/ez_curl/step_02.webp",
+          "title": "Movement",
+          "instruction": "Bend the elbows to bring the bar toward your chest. Lower fully while keeping wrists straight.",
+          "description": "EZ Bar Biceps Curl, movement. Bend the elbows to bring the bar toward your chest. Lower fully while keeping wrists straight."
+        }
+      ]
+    },
+    {
+      "id": "hammer",
+      "name": "Dumbbell Hammer Curl",
+      "primary": [
+        "Biceps",
+        "Forearms"
+      ],
+      "secondary": [
+        "Grip"
+      ],
+      "equipment": "Dumbbell",
+      "difficulty": "Beginner",
+      "type": "WEIGHTED",
+      "rest": 60,
+      "unit": "reps",
+      "breathing": "Exhale while curling and inhale as you lower.",
+      "form": "Keep thumbs pointing upward through the lift.",
+      "mistake": "Swinging your torso or letting elbows slide forward.",
+      "safety": "Keep the grip firm without bending your wrists.",
+      "steps": [
+        {
+          "number": 1,
+          "asset": "exercises/hammer/step_01.webp",
+          "title": "Setup",
+          "instruction": "Stand with one dumbbell at each side and palms facing your thighs.",
+          "description": "Dumbbell Hammer Curl, setup. Stand with one dumbbell at each side and palms facing your thighs."
+        },
+        {
+          "number": 2,
+          "asset": "exercises/hammer/step_02.webp",
+          "title": "Movement",
+          "instruction": "Flex both elbows without turning your palms, bring the weights toward your shoulders, then lower slowly.",
+          "description": "Dumbbell Hammer Curl, movement. Flex both elbows without turning your palms, bring the weights toward your shoulders, then lower slowly."
+        }
+      ]
+    },
+    {
+      "id": "wrist_curl",
+      "name": "Dumbbell Wrist Curl",
+      "primary": [
+        "Forearms"
+      ],
+      "secondary": [
+        "Grip"
+      ],
+      "equipment": "Dumbbell",
+      "difficulty": "Beginner",
+      "type": "WEIGHTED",
+      "rest": 60,
+      "unit": "reps",
+      "breathing": "Exhale up and inhale down.",
+      "form": "Use a small, controlled range.",
+      "mistake": "Lifting the elbows or forcing deep wrist extension.",
+      "safety": "Stop for wrist pain or tingling.",
+      "steps": [
+        {
+          "number": 1,
+          "asset": "exercises/wrist_curl/step_01.webp",
+          "title": "Setup",
+          "instruction": "Sit with forearms supported on thighs, palms up and wrists just beyond the knees. Hold light dumbbells.",
+          "description": "Dumbbell Wrist Curl, setup. Sit with forearms supported on thighs, palms up and wrists just beyond the knees. Hold light dumbbells."
+        },
+        {
+          "number": 2,
+          "asset": "exercises/wrist_curl/step_02.webp",
+          "title": "Movement",
+          "instruction": "Curl your hands up at the wrists without lifting your forearms. Lower to a comfortable stretch.",
+          "description": "Dumbbell Wrist Curl, movement. Curl your hands up at the wrists without lifting your forearms. Lower to a comfortable stretch."
+        }
+      ]
+    },
+    {
+      "id": "rdl",
+      "name": "Romanian Deadlift",
+      "primary": [
+        "Hamstrings",
+        "Glutes"
+      ],
+      "secondary": [
+        "Lower back",
+        "Core",
+        "Grip"
+      ],
+      "equipment": "Barbell",
+      "difficulty": "Advanced",
+      "type": "WEIGHTED",
+      "rest": 120,
+      "unit": "reps",
+      "breathing": "Inhale and brace before the hinge. Exhale as you stand.",
+      "form": "Return by driving your hips forward until upright, with no backward lean.",
+      "mistake": "Bending the knees into a squat or moving the bar away from the legs.",
+      "safety": "Start light and shorten depth if you cannot maintain a neutral spine.",
+      "steps": [
+        {
+          "number": 1,
+          "asset": "exercises/rdl/step_01.webp",
+          "title": "Setup",
+          "instruction": "Stand with the bar in front of thighs, feet hip-width apart, and knees slightly bent.",
+          "description": "Romanian Deadlift, setup. Stand with the bar in front of thighs, feet hip-width apart, and knees slightly bent."
+        },
+        {
+          "number": 2,
+          "asset": "exercises/rdl/step_02.webp",
+          "title": "Hip hinge",
+          "instruction": "Send hips back with the bar brushing your thighs and shins. Stop when you feel hamstring tension before your back rounds.",
+          "description": "Romanian Deadlift, hip hinge. Send hips back with the bar brushing your thighs and shins. Stop when you feel hamstring tension before your back rounds."
+        },
+        {
+          "number": 3,
+          "asset": "exercises/rdl/step_03.webp",
+          "title": "Return upright",
+          "instruction": "Drive your hips forward to stand tall. Keep the bar close and finish with hips stacked over your feet.",
+          "description": "Romanian Deadlift, return upright. Drive your hips forward to stand tall. Keep the bar close and finish with hips stacked over your feet."
+        }
+      ]
+    },
+    {
+      "id": "split_squat",
+      "name": "Bulgarian Split Squat",
+      "primary": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondary": [
+        "Hamstrings",
+        "Core"
+      ],
+      "equipment": "Bench",
+      "difficulty": "Intermediate",
+      "type": "UNILATERAL",
+      "rest": 120,
+      "unit": "reps per leg",
+      "breathing": "Inhale down and exhale as you stand.",
+      "form": "Keep the front knee tracking with the toes.",
+      "mistake": "Pushing hard off the back foot or setting the front foot too close.",
+      "safety": "Practice with bodyweight or a steady hand support first.",
+      "steps": [
+        {
+          "number": 1,
+          "asset": "exercises/split_squat/step_01.webp",
+          "title": "Setup",
+          "instruction": "Plant your front foot far enough from the bench to keep it flat. Rest the top of the back foot on the bench.",
+          "description": "Bulgarian Split Squat, setup. Plant your front foot far enough from the bench to keep it flat. Rest the top of the back foot on the bench."
+        },
+        {
+          "number": 2,
+          "asset": "exercises/split_squat/step_02.webp",
+          "title": "Movement",
+          "instruction": "Bend the front hip and knee to lower the back knee toward the floor. Press through the front foot to rise, then switch sides.",
+          "description": "Bulgarian Split Squat, movement. Bend the front hip and knee to lower the back knee toward the floor. Press through the front foot to rise, then switch sides."
+        }
+      ]
+    },
+    {
+      "id": "hip_thrust",
+      "name": "Barbell Hip Thrust",
+      "primary": [
+        "Glutes"
+      ],
+      "secondary": [
+        "Hamstrings",
+        "Core"
+      ],
+      "equipment": "Barbell",
+      "difficulty": "Intermediate",
+      "type": "WEIGHTED",
+      "rest": 120,
+      "unit": "reps",
+      "breathing": "Exhale as hips rise and inhale as they lower.",
+      "form": "At the top, aim for near-vertical shins and ribs down.",
+      "mistake": "Finishing by arching the lower back.",
+      "safety": "Secure the bench and pad the bar before loading.",
+      "steps": [
+        {
+          "number": 1,
+          "asset": "exercises/hip_thrust/step_01.webp",
+          "title": "Setup",
+          "instruction": "Rest your upper back against a stable bench and place a padded barbell across the hip crease. Plant feet flat.",
+          "description": "Barbell Hip Thrust, setup. Rest your upper back against a stable bench and place a padded barbell across the hip crease. Plant feet flat."
+        },
+        {
+          "number": 2,
+          "asset": "exercises/hip_thrust/step_02.webp",
+          "title": "Movement",
+          "instruction": "Drive through your feet until thighs and torso align, then lower with control. Keep your chin tucked.",
+          "description": "Barbell Hip Thrust, movement. Drive through your feet until thighs and torso align, then lower with control. Keep your chin tucked."
+        }
+      ]
+    },
+    {
+      "id": "lying_curl",
+      "name": "Lying Leg Curl",
+      "primary": [
+        "Hamstrings"
+      ],
+      "secondary": [
+        "Calves"
+      ],
+      "equipment": "Machine",
+      "difficulty": "Beginner",
+      "type": "WEIGHTED",
+      "rest": 90,
+      "unit": "reps",
+      "breathing": "Exhale on the curl and inhale as you lower.",
+      "form": "Keep hip bones against the pad.",
+      "mistake": "Arching up or speeding through the lowering phase.",
+      "safety": "Check that the knee aligns with the machine pivot.",
+      "steps": [
+        {
+          "number": 1,
+          "asset": "exercises/lying_curl/step_01.webp",
+          "title": "Setup",
+          "instruction": "Lie face down, knees just past the bench edge. Set the pad just above the heels.",
+          "description": "Lying Leg Curl, setup. Lie face down, knees just past the bench edge. Set the pad just above the heels."
+        },
+        {
+          "number": 2,
+          "asset": "exercises/lying_curl/step_02.webp",
+          "title": "Movement",
+          "instruction": "Curl your heels toward your hips without raising your pelvis. Return smoothly.",
+          "description": "Lying Leg Curl, movement. Curl your heels toward your hips without raising your pelvis. Return smoothly."
+        }
+      ]
+    },
+    {
+      "id": "seated_calf",
+      "name": "Seated Calf Raise",
+      "primary": [
+        "Calves"
+      ],
+      "secondary": [
+        "Core"
+      ],
+      "equipment": "Machine",
+      "difficulty": "Beginner",
+      "type": "WEIGHTED",
+      "rest": 60,
+      "unit": "reps",
+      "breathing": "Exhale up and inhale down.",
+      "form": "Keep feet facing forward and move at the ankles.",
+      "mistake": "Bouncing or letting the knees drift side to side.",
+      "safety": "Make sure the safety lever is engaged before you get off.",
+      "steps": [
+        {
+          "number": 1,
+          "asset": "exercises/seated_calf/step_01.webp",
+          "title": "Setup",
+          "instruction": "Sit with the thigh pad above the knees and the balls of your feet on the platform, heels hanging.",
+          "description": "Seated Calf Raise, setup. Sit with the thigh pad above the knees and the balls of your feet on the platform, heels hanging."
+        },
+        {
+          "number": 2,
+          "asset": "exercises/seated_calf/step_02.webp",
+          "title": "Movement",
+          "instruction": "Lift your heels as far as comfortable, pause, and slowly lower them below the platform.",
+          "description": "Seated Calf Raise, movement. Lift your heels as far as comfortable, pause, and slowly lower them below the platform."
+        }
+      ]
+    },
+    {
+      "id": "back_extension",
+      "name": "Back Extension",
+      "primary": [
+        "Lower back",
+        "Glutes"
+      ],
+      "secondary": [
+        "Hamstrings",
+        "Core"
+      ],
+      "equipment": "Roman chair",
+      "difficulty": "Intermediate",
+      "type": "BODYWEIGHT",
+      "rest": 120,
+      "unit": "reps",
+      "breathing": "Inhale down and exhale as you rise.",
+      "form": "Move through the hips and keep your neck in line with your spine.",
+      "mistake": "Arching above neutral or dropping quickly into the hinge.",
+      "safety": "Begin unloaded and stop if you feel sharp or radiating discomfort.",
+      "steps": [
+        {
+          "number": 1,
+          "asset": "exercises/back_extension/step_01.webp",
+          "title": "Setup",
+          "instruction": "Set the pad below the hip crease, secure your feet, and hinge at the hips with a long spine.",
+          "description": "Back Extension, setup. Set the pad below the hip crease, secure your feet, and hinge at the hips with a long spine."
+        },
+        {
+          "number": 2,
+          "asset": "exercises/back_extension/step_02.webp",
+          "title": "Movement",
+          "instruction": "Extend the hips until shoulders, hips, and heels align. Stop at that line and lower slowly.",
+          "description": "Back Extension, movement. Extend the hips until shoulders, hips, and heels align. Stop at that line and lower slowly."
+        }
+      ]
+    },
+    {
+      "id": "knee_raise",
+      "name": "Hanging Knee Raise",
+      "primary": [
+        "Abs",
+        "Core"
+      ],
+      "secondary": [
+        "Grip",
+        "Obliques"
+      ],
+      "equipment": "Pull-up bar",
+      "difficulty": "Intermediate",
+      "type": "BODYWEIGHT",
+      "rest": 60,
+      "unit": "reps",
+      "breathing": "Exhale on the lift and inhale on the way down.",
+      "form": "Use a slow return to reset before each rep.",
+      "mistake": "Kicking your legs or swinging from the shoulders.",
+      "safety": "Use a stable step to mount and dismount the bar.",
+      "steps": [
+        {
+          "number": 1,
+          "asset": "exercises/knee_raise/step_01.webp",
+          "title": "Setup",
+          "instruction": "Grip the bar just outside shoulder width and hang with controlled shoulders and still legs.",
+          "description": "Hanging Knee Raise, setup. Grip the bar just outside shoulder width and hang with controlled shoulders and still legs."
+        },
+        {
+          "number": 2,
+          "asset": "exercises/knee_raise/step_02.webp",
+          "title": "Movement",
+          "instruction": "Lift bent knees toward your waist and gently curl the pelvis. Lower without swinging.",
+          "description": "Hanging Knee Raise, movement. Lift bent knees toward your waist and gently curl the pelvis. Lower without swinging."
+        }
+      ]
+    },
+    {
+      "id": "bird_dog",
+      "name": "Bird Dog",
+      "primary": [
+        "Core",
+        "Lower back"
+      ],
+      "secondary": [
+        "Glutes",
+        "Obliques"
+      ],
+      "equipment": "Mat",
+      "difficulty": "Beginner",
+      "type": "MOBILITY",
+      "rest": 0,
+      "unit": "reps per side",
+      "breathing": "Exhale as you reach and breathe through the brief hold.",
+      "form": "Keep your pelvis level and imagine reaching long.",
+      "mistake": "Lifting the foot above hip height or twisting your trunk.",
+      "safety": "Shorten the reach if you cannot keep a steady back.",
+      "steps": [
+        {
+          "number": 1,
+          "asset": "exercises/bird_dog/step_01.webp",
+          "title": "Setup",
+          "instruction": "Start on hands and knees, hands under shoulders and knees under hips.",
+          "description": "Bird Dog, setup. Start on hands and knees, hands under shoulders and knees under hips."
+        },
+        {
+          "number": 2,
+          "asset": "exercises/bird_dog/step_02.webp",
+          "title": "Movement",
+          "instruction": "Reach one arm forward and the opposite leg back to torso height. Return slowly and alternate.",
+          "description": "Bird Dog, movement. Reach one arm forward and the opposite leg back to torso height. Return slowly and alternate."
+        }
+      ]
+    },
+    {
+      "id": "incline_bench",
+      "name": "Incline Barbell Bench Press",
+      "primary": [
+        "Chest",
+        "Front shoulders"
+      ],
+      "secondary": [
+        "Triceps"
+      ],
+      "equipment": "Barbell",
+      "difficulty": "Intermediate",
+      "type": "WEIGHTED",
+      "rest": 120,
+      "unit": "reps",
+      "breathing": "Inhale as you lower and exhale during the press.",
+      "form": "Keep your shoulder blades anchored and wrists over elbows.",
+      "mistake": "Lowering toward the throat or letting wrists bend far back.",
+      "safety": "Use a spotter or correctly set rack safeties.",
+      "steps": [
+        {
+          "number": 1,
+          "asset": "exercises/incline_bench/step_01.webp",
+          "title": "Setup",
+          "instruction": "Set a low-incline bench under the rack. Plant feet, grip outside shoulder width, and lower the bar toward the upper chest.",
+          "description": "Incline Barbell Bench Press, setup. Set a low-incline bench under the rack. Plant feet, grip outside shoulder width, and lower the bar toward the upper chest."
+        },
+        {
+          "number": 2,
+          "asset": "exercises/incline_bench/step_02.webp",
+          "title": "Movement",
+          "instruction": "Press up and slightly back until the bar is balanced above your shoulders.",
+          "description": "Incline Barbell Bench Press, movement. Press up and slightly back until the bar is balanced above your shoulders."
+        }
+      ]
+    },
+    {
+      "id": "machine_press",
+      "name": "Machine Chest Press",
+      "primary": [
+        "Chest"
+      ],
+      "secondary": [
+        "Front shoulders",
+        "Triceps"
+      ],
+      "equipment": "Machine",
+      "difficulty": "Beginner",
+      "type": "WEIGHTED",
+      "rest": 90,
+      "unit": "reps",
+      "breathing": "Exhale on the press and inhale on return.",
+      "form": "Keep wrists in line with your forearms.",
+      "mistake": "Shrugging or rounding shoulders off the back pad.",
+      "safety": "Use the machine's start assist if the grips begin too far back.",
+      "steps": [
+        {
+          "number": 1,
+          "asset": "exercises/machine_press/step_01.webp",
+          "title": "Setup",
+          "instruction": "Adjust the seat so handles align with mid-chest. Keep feet flat and back on the pad.",
+          "description": "Machine Chest Press, setup. Adjust the seat so handles align with mid-chest. Keep feet flat and back on the pad."
+        },
+        {
+          "number": 2,
+          "asset": "exercises/machine_press/step_02.webp",
+          "title": "Movement",
+          "instruction": "Press the handles forward until your elbows are almost straight, then return without losing shoulder position.",
+          "description": "Machine Chest Press, movement. Press the handles forward until your elbows are almost straight, then return without losing shoulder position."
+        }
+      ]
+    },
+    {
+      "id": "pec_deck",
+      "name": "Pec Deck Fly",
+      "primary": [
+        "Chest"
+      ],
+      "secondary": [
+        "Front shoulders"
+      ],
+      "equipment": "Machine",
+      "difficulty": "Beginner",
+      "type": "WEIGHTED",
+      "rest": 60,
+      "unit": "reps",
+      "breathing": "Exhale as you close and inhale as you open.",
+      "form": "Keep your chest against the back pad and elbow bend consistent.",
+      "mistake": "Starting with the arms forced behind the body.",
+      "safety": "Adjust the start stops if the open position strains your shoulder.",
+      "steps": [
+        {
+          "number": 1,
+          "asset": "exercises/pec_deck/step_01.webp",
+          "title": "Setup",
+          "instruction": "Adjust the seat so handles are around chest level. Open upper arms with a slight elbow bend.",
+          "description": "Pec Deck Fly, setup. Adjust the seat so handles are around chest level. Open upper arms with a slight elbow bend."
+        },
+        {
+          "number": 2,
+          "asset": "exercises/pec_deck/step_02.webp",
+          "title": "Movement",
+          "instruction": "Draw both arms together in front of the chest, then slowly reopen to a comfortable range.",
+          "description": "Pec Deck Fly, movement. Draw both arms together in front of the chest, then slowly reopen to a comfortable range."
+        }
+      ]
+    },
+    {
+      "id": "cable_lateral",
+      "name": "Cable Lateral Raise",
+      "primary": [
+        "Side shoulders"
+      ],
+      "secondary": [
+        "Traps"
+      ],
+      "equipment": "Cable",
+      "difficulty": "Intermediate",
+      "type": "UNILATERAL",
+      "rest": 60,
+      "unit": "reps per side",
+      "breathing": "Exhale as you lift and inhale as you lower.",
+      "form": "Keep shoulders level and your body still.",
+      "mistake": "Shrugging or leaning to move the stack.",
+      "safety": "Choose a light weight and give the cable a clear path.",
+      "steps": [
+        {
+          "number": 1,
+          "asset": "exercises/cable_lateral/step_01.webp",
+          "title": "Setup",
+          "instruction": "Stand sideways to a low pulley. Take the handle in the outside hand with your arm across the front of your thigh.",
+          "description": "Cable Lateral Raise, setup. Stand sideways to a low pulley. Take the handle in the outside hand with your arm across the front of your thigh."
+        },
+        {
+          "number": 2,
+          "asset": "exercises/cable_lateral/step_02.webp",
+          "title": "Movement",
+          "instruction": "Lift the arm outward to shoulder height with a soft elbow, then lower across your body. Switch sides.",
+          "description": "Cable Lateral Raise, movement. Lift the arm outward to shoulder height with a soft elbow, then lower across your body. Switch sides."
+        }
+      ]
+    },
+    {
+      "id": "assisted_dips",
+      "name": "Assisted Dips",
+      "primary": [
+        "Triceps",
+        "Chest"
+      ],
+      "secondary": [
+        "Front shoulders"
+      ],
+      "equipment": "Machine",
+      "difficulty": "Intermediate",
+      "type": "ASSISTED",
+      "rest": 120,
+      "unit": "reps",
+      "breathing": "Inhale as you lower and exhale as you press.",
+      "form": "A larger counterweight provides more assistance.",
+      "mistake": "Dropping too deep or allowing shoulders to rise to your ears.",
+      "safety": "Learn how to mount the moving pad before starting a set.",
+      "steps": [
+        {
+          "number": 1,
+          "asset": "exercises/assisted_dips/step_01.webp",
+          "title": "Setup",
+          "instruction": "Grip parallel bars and place knees on the pad as directed by the machine. Begin with arms nearly straight and shoulders down.",
+          "description": "Assisted Dips, setup. Grip parallel bars and place knees on the pad as directed by the machine. Begin with arms nearly straight and shoulders down."
+        },
+        {
+          "number": 2,
+          "asset": "exercises/assisted_dips/step_02.webp",
+          "title": "Movement",
+          "instruction": "Bend elbows to lower comfortably, then drive through the bars to rise. Follow the pad when stepping off.",
+          "description": "Assisted Dips, movement. Bend elbows to lower comfortably, then drive through the bars to rise. Follow the pad when stepping off."
+        }
+      ]
+    },
+    {
+      "id": "cable_push",
+      "name": "Cable Triceps Pushdown",
+      "primary": [
+        "Triceps"
+      ],
+      "secondary": [
+        "Forearms"
+      ],
+      "equipment": "Cable",
+      "difficulty": "Beginner",
+      "type": "WEIGHTED",
+      "rest": 60,
+      "unit": "reps",
+      "breathing": "Exhale down and inhale on the return.",
+      "form": "Keep your wrists straight and pressure even on both sides.",
+      "mistake": "Hinging forward to press with bodyweight.",
+      "safety": "Avoid slamming the stack or snapping the elbows straight.",
+      "steps": [
+        {
+          "number": 1,
+          "asset": "exercises/cable_push/step_01.webp",
+          "title": "Setup",
+          "instruction": "Stand at a high cable with an overhand grip on a straight bar, elbows bent and near your sides.",
+          "description": "Cable Triceps Pushdown, setup. Stand at a high cable with an overhand grip on a straight bar, elbows bent and near your sides."
+        },
+        {
+          "number": 2,
+          "asset": "exercises/cable_push/step_02.webp",
+          "title": "Movement",
+          "instruction": "Extend elbows until the bar approaches your thighs. Let it return smoothly without moving upper arms.",
+          "description": "Cable Triceps Pushdown, movement. Extend elbows until the bar approaches your thighs. Let it return smoothly without moving upper arms."
+        }
+      ]
+    },
+    {
+      "id": "lat_neutral",
+      "name": "Neutral Grip Lat Pulldown",
+      "primary": [
+        "Lats"
+      ],
+      "secondary": [
+        "Upper back",
+        "Biceps",
+        "Middle back"
+      ],
+      "equipment": "Cable",
+      "difficulty": "Beginner",
+      "type": "WEIGHTED",
+      "rest": 90,
+      "unit": "reps",
+      "breathing": "Exhale on the pull and inhale on the way up.",
+      "form": "Keep a small fixed lean and shoulders away from ears during the pull.",
+      "mistake": "Chasing extra range by leaning far back.",
+      "safety": "Adjust the thigh pad before releasing the stack.",
+      "steps": [
+        {
+          "number": 1,
+          "asset": "exercises/lat_neutral/step_01.webp",
+          "title": "Setup",
+          "instruction": "Hold a neutral-grip handle with palms facing each other and secure thighs under the pad.",
+          "description": "Neutral Grip Lat Pulldown, setup. Hold a neutral-grip handle with palms facing each other and secure thighs under the pad."
+        },
+        {
+          "number": 2,
+          "asset": "exercises/lat_neutral/step_02.webp",
+          "title": "Movement",
+          "instruction": "Bring the handle toward the upper chest with elbows close to your ribs. Return overhead under control.",
+          "description": "Neutral Grip Lat Pulldown, movement. Bring the handle toward the upper chest with elbows close to your ribs. Return overhead under control."
+        }
+      ]
+    },
+    {
+      "id": "tbar",
+      "name": "Chest Supported T-Bar Row",
+      "primary": [
+        "Middle back",
+        "Upper back"
+      ],
+      "secondary": [
+        "Lats",
+        "Rear shoulders",
+        "Biceps"
+      ],
+      "equipment": "Machine",
+      "difficulty": "Intermediate",
+      "type": "WEIGHTED",
+      "rest": 90,
+      "unit": "reps",
+      "breathing": "Exhale as you row and inhale as you lower.",
+      "form": "Keep your neck aligned with your torso.",
+      "mistake": "Pulling your chest off the pad or shrugging.",
+      "safety": "Make sure the lever is racked before stepping off.",
+      "steps": [
+        {
+          "number": 1,
+          "asset": "exercises/tbar/step_01.webp",
+          "title": "Setup",
+          "instruction": "Brace feet on the platform and rest chest on the angled pad. Take the handles with arms extended.",
+          "description": "Chest Supported T-Bar Row, setup. Brace feet on the platform and rest chest on the angled pad. Take the handles with arms extended."
+        },
+        {
+          "number": 2,
+          "asset": "exercises/tbar/step_02.webp",
+          "title": "Movement",
+          "instruction": "Row the handles toward your ribs without lifting your chest. Lower smoothly to a reach.",
+          "description": "Chest Supported T-Bar Row, movement. Row the handles toward your ribs without lifting your chest. Lower smoothly to a reach."
+        }
+      ]
+    },
+    {
+      "id": "straight_arm",
+      "name": "Straight Arm Cable Pulldown",
+      "primary": [
+        "Lats"
+      ],
+      "secondary": [
+        "Triceps",
+        "Core"
+      ],
+      "equipment": "Cable",
+      "difficulty": "Intermediate",
+      "type": "WEIGHTED",
+      "rest": 60,
+      "unit": "reps",
+      "breathing": "Exhale down and inhale on the return.",
+      "form": "Keep ribs from flaring as hands travel overhead.",
+      "mistake": "Bending and straightening the elbows like a pushdown.",
+      "safety": "Stand far enough from the machine for a smooth cable path.",
+      "steps": [
+        {
+          "number": 1,
+          "asset": "exercises/straight_arm/step_01.webp",
+          "title": "Setup",
+          "instruction": "Face a high pulley with arms reaching forward and up, elbows softly bent, hips slightly hinged.",
+          "description": "Straight Arm Cable Pulldown, setup. Face a high pulley with arms reaching forward and up, elbows softly bent, hips slightly hinged."
+        },
+        {
+          "number": 2,
+          "asset": "exercises/straight_arm/step_02.webp",
+          "title": "Movement",
+          "instruction": "Sweep the handle down toward your thighs using your shoulders. Keep elbows at the same angle as you return.",
+          "description": "Straight Arm Cable Pulldown, movement. Sweep the handle down toward your thighs using your shoulders. Keep elbows at the same angle as you return."
+        }
+      ]
+    },
+    {
+      "id": "reverse_pec",
+      "name": "Reverse Pec Deck Fly",
+      "primary": [
+        "Rear shoulders"
+      ],
+      "secondary": [
+        "Middle back",
+        "Traps"
+      ],
+      "equipment": "Machine",
+      "difficulty": "Beginner",
+      "type": "WEIGHTED",
+      "rest": 60,
+      "unit": "reps",
+      "breathing": "Exhale as arms open and inhale as they return.",
+      "form": "Keep chest on the pad and wrists in line with your forearms.",
+      "mistake": "Forcing the upper arms far behind the body.",
+      "safety": "Use the seat and handle settings that let shoulders move comfortably.",
+      "steps": [
+        {
+          "number": 1,
+          "asset": "exercises/reverse_pec/step_01.webp",
+          "title": "Setup",
+          "instruction": "Face the chest pad and take the handles at shoulder height with a slight elbow bend.",
+          "description": "Reverse Pec Deck Fly, setup. Face the chest pad and take the handles at shoulder height with a slight elbow bend."
+        },
+        {
+          "number": 2,
+          "asset": "exercises/reverse_pec/step_02.webp",
+          "title": "Movement",
+          "instruction": "Sweep upper arms out to the sides and return the handles forward under control.",
+          "description": "Reverse Pec Deck Fly, movement. Sweep upper arms out to the sides and return the handles forward under control."
+        }
+      ]
+    },
+    {
+      "id": "shrug",
+      "name": "Dumbbell Shrug",
+      "primary": [
+        "Traps"
+      ],
+      "secondary": [
+        "Grip",
+        "Forearms"
+      ],
+      "equipment": "Dumbbell",
+      "difficulty": "Beginner",
+      "type": "WEIGHTED",
+      "rest": 60,
+      "unit": "reps",
+      "breathing": "Exhale on the lift and inhale on the return.",
+      "form": "Keep your neck neutral and knees soft.",
+      "mistake": "Rolling the shoulders or bobbing your knees.",
+      "safety": "Set down heavy dumbbells in a controlled hinge.",
+      "steps": [
+        {
+          "number": 1,
+          "asset": "exercises/shrug/step_01.webp",
+          "title": "Setup",
+          "instruction": "Stand tall with a dumbbell hanging from each hand and elbows straight.",
+          "description": "Dumbbell Shrug, setup. Stand tall with a dumbbell hanging from each hand and elbows straight."
+        },
+        {
+          "number": 2,
+          "asset": "exercises/shrug/step_02.webp",
+          "title": "Movement",
+          "instruction": "Lift your shoulders directly toward your ears, pause briefly, then allow them to lower.",
+          "description": "Dumbbell Shrug, movement. Lift your shoulders directly toward your ears, pause briefly, then allow them to lower."
+        }
+      ]
+    },
+    {
+      "id": "preacher",
+      "name": "Preacher Curl",
+      "primary": [
+        "Biceps"
+      ],
+      "secondary": [
+        "Forearms"
+      ],
+      "equipment": "Barbell",
+      "difficulty": "Intermediate",
+      "type": "WEIGHTED",
+      "rest": 60,
+      "unit": "reps",
+      "breathing": "Exhale up and inhale down.",
+      "form": "Keep the wrists in line with your forearms.",
+      "mistake": "Dropping into full elbow extension under load.",
+      "safety": "Use a load that allows control at the bottom.",
+      "steps": [
+        {
+          "number": 1,
+          "asset": "exercises/preacher/step_01.webp",
+          "title": "Setup",
+          "instruction": "Sit with upper arms resting against the angled pad and grip the bar palms up with elbows nearly straight.",
+          "description": "Preacher Curl, setup. Sit with upper arms resting against the angled pad and grip the bar palms up with elbows nearly straight."
+        },
+        {
+          "number": 2,
+          "asset": "exercises/preacher/step_02.webp",
+          "title": "Movement",
+          "instruction": "Curl the bar toward your shoulders while upper arms stay on the pad. Lower slowly.",
+          "description": "Preacher Curl, movement. Curl the bar toward your shoulders while upper arms stay on the pad. Lower slowly."
+        }
+      ]
+    },
+    {
+      "id": "reverse_curl",
+      "name": "Reverse EZ Bar Curl",
+      "primary": [
+        "Forearms",
+        "Biceps"
+      ],
+      "secondary": [
+        "Grip"
+      ],
+      "equipment": "Barbell",
+      "difficulty": "Beginner",
+      "type": "WEIGHTED",
+      "rest": 60,
+      "unit": "reps",
+      "breathing": "Exhale as you curl and inhale on return.",
+      "form": "Keep the backs of your hands aligned with your forearms.",
+      "mistake": "Throwing hips forward or curling the wrists.",
+      "safety": "Use less weight than you would for an underhand curl.",
+      "steps": [
+        {
+          "number": 1,
+          "asset": "exercises/reverse_curl/step_01.webp",
+          "title": "Setup",
+          "instruction": "Grip the angled bar overhand at thigh height with palms facing down, elbows tucked.",
+          "description": "Reverse EZ Bar Curl, setup. Grip the angled bar overhand at thigh height with palms facing down, elbows tucked."
+        },
+        {
+          "number": 2,
+          "asset": "exercises/reverse_curl/step_02.webp",
+          "title": "Movement",
+          "instruction": "Bend your elbows until the bar approaches chest height, then lower without bending your wrists.",
+          "description": "Reverse EZ Bar Curl, movement. Bend your elbows until the bar approaches chest height, then lower without bending your wrists."
+        }
+      ]
+    },
+    {
+      "id": "farmer",
+      "name": "Farmer’s Carry",
+      "primary": [
+        "Grip",
+        "Forearms",
+        "Core"
+      ],
+      "secondary": [
+        "Traps",
+        "Glutes"
+      ],
+      "equipment": "Dumbbell",
+      "difficulty": "Intermediate",
+      "type": "LOADED_TIMED",
+      "rest": 60,
+      "unit": "sec",
+      "breathing": "Breathe steadily as you walk.",
+      "form": "Keep your torso upright without leaning to either side.",
+      "mistake": "Taking long strides or letting the weights swing into your legs.",
+      "safety": "Clear the walking route before picking up the weights.",
+      "steps": [
+        {
+          "number": 1,
+          "asset": "exercises/farmer/step_01.webp",
+          "title": "Setup",
+          "instruction": "Stand between the weights and pick them up by bending hips and knees with a long spine.",
+          "description": "Farmer’s Carry, setup. Stand between the weights and pick them up by bending hips and knees with a long spine."
+        },
+        {
+          "number": 2,
+          "asset": "exercises/farmer/step_02.webp",
+          "title": "Movement",
+          "instruction": "Walk with short, even steps and weights hanging close to your sides. Set them down under control.",
+          "description": "Farmer’s Carry, movement. Walk with short, even steps and weights hanging close to your sides. Set them down under control."
+        }
+      ]
+    },
+    {
+      "id": "walking",
+      "name": "Relaxed Walking",
+      "primary": [
+        "Cardio"
+      ],
+      "secondary": [
+        "Calves",
+        "Full body"
+      ],
+      "equipment": "None",
+      "difficulty": "Beginner",
+      "type": "CARDIO",
+      "rest": 0,
+      "unit": "sec",
+      "breathing": "Breathe freely at an easy pace.",
+      "form": "Keep shoulders relaxed and look ahead.",
+      "mistake": "Forcing a long stride or walking faster than comfortable.",
+      "safety": "Choose a clear, well-lit route and suitable shoes.",
+      "steps": [
+        {
+          "number": 1,
+          "asset": "exercises/walking/step_01.webp",
+          "title": "Heel contact",
+          "instruction": "Stand tall and begin with short, comfortable steps on a clear route.",
+          "description": "Relaxed Walking, heel contact. Stand tall and begin with short, comfortable steps on a clear route."
+        },
+        {
+          "number": 2,
+          "asset": "exercises/walking/step_02.webp",
+          "title": "Mid-stance",
+          "instruction": "Let arms swing naturally as you shift weight from one foot to the other at a conversational pace.",
+          "description": "Relaxed Walking, mid-stance. Let arms swing naturally as you shift weight from one foot to the other at a conversational pace."
+        }
+      ]
+    },
+    {
+      "id": "chin_tuck",
+      "name": "Chin Tuck",
+      "primary": [
+        "Neck mobility"
+      ],
+      "secondary": [
+        "Upper back"
+      ],
+      "equipment": "None",
+      "difficulty": "Beginner",
+      "type": "MOBILITY",
+      "rest": 0,
+      "unit": "reps",
+      "breathing": "Exhale gently as you glide back.",
+      "form": "Keep the eyes level while the head slides horizontally.",
+      "mistake": "Looking down or pushing hard into the end range.",
+      "safety": "Stop if you experience dizziness, pain, or tingling.",
+      "steps": [
+        {
+          "number": 1,
+          "asset": "exercises/chin_tuck/step_01.webp",
+          "title": "Setup",
+          "instruction": "Sit or stand tall with ears over shoulders and eyes looking straight ahead.",
+          "description": "Chin Tuck, setup. Sit or stand tall with ears over shoulders and eyes looking straight ahead."
+        },
+        {
+          "number": 2,
+          "asset": "exercises/chin_tuck/step_02.webp",
+          "title": "Movement",
+          "instruction": "Glide your head backward gently as if making a small double chin, then return to neutral.",
+          "description": "Chin Tuck, movement. Glide your head backward gently as if making a small double chin, then return to neutral."
+        }
+      ]
+    },
+    {
+      "id": "wall_angel",
+      "name": "Wall Angel",
+      "primary": [
+        "Upper back",
+        "Rear shoulders"
+      ],
+      "secondary": [
+        "Side shoulders",
+        "Core"
+      ],
+      "equipment": "Wall",
+      "difficulty": "Beginner",
+      "type": "MOBILITY",
+      "rest": 0,
+      "unit": "reps",
+      "breathing": "Exhale as arms rise and inhale as they lower.",
+      "form": "Let wrists sit away from the wall if mobility requires it.",
+      "mistake": "Forcing hands to the wall by arching your lower back.",
+      "safety": "Only reach as high as you can comfortably control.",
+      "steps": [
+        {
+          "number": 1,
+          "asset": "exercises/wall_angel/step_01.webp",
+          "title": "Setup",
+          "instruction": "Stand with your back near a wall and feet slightly away. Bend arms into a comfortable W position.",
+          "description": "Wall Angel, setup. Stand with your back near a wall and feet slightly away. Bend arms into a comfortable W position."
+        },
+        {
+          "number": 2,
+          "asset": "exercises/wall_angel/step_02.webp",
+          "title": "Movement",
+          "instruction": "Slide arms up toward a Y without lifting the ribs, then return to the W.",
+          "description": "Wall Angel, movement. Slide arms up toward a Y without lifting the ribs, then return to the W."
+        }
+      ]
+    },
+    {
+      "id": "cat_cow",
+      "name": "Cat Cow Stretch",
+      "primary": [
+        "Lower back",
+        "Core"
+      ],
+      "secondary": [
+        "Upper back"
+      ],
+      "equipment": "Mat",
+      "difficulty": "Beginner",
+      "type": "MOBILITY",
+      "rest": 0,
+      "unit": "reps",
+      "breathing": "Inhale as your chest opens and exhale as your back rounds.",
+      "form": "Move gradually from the pelvis through your spine.",
+      "mistake": "Flinging your head back or dropping into an extreme arch.",
+      "safety": "Keep both positions inside a comfortable range.",
+      "steps": [
+        {
+          "number": 1,
+          "asset": "exercises/cat_cow/step_01.webp",
+          "title": "Cow position",
+          "instruction": "From hands and knees, gently tip your pelvis and let your chest open while keeping shoulders supported.",
+          "description": "Cat Cow Stretch, cow position. From hands and knees, gently tip your pelvis and let your chest open while keeping shoulders supported."
+        },
+        {
+          "number": 2,
+          "asset": "exercises/cat_cow/step_02.webp",
+          "title": "Cat position",
+          "instruction": "Press the floor away and round your back, letting your head follow naturally. Alternate smoothly.",
+          "description": "Cat Cow Stretch, cat position. Press the floor away and round your back, letting your head follow naturally. Alternate smoothly."
+        }
+      ]
+    },
+    {
+      "id": "bridge",
+      "name": "Glute Bridge",
+      "primary": [
+        "Glutes"
+      ],
+      "secondary": [
+        "Hamstrings",
+        "Core"
+      ],
+      "equipment": "Mat",
+      "difficulty": "Beginner",
+      "type": "MOBILITY",
+      "rest": 0,
+      "unit": "reps",
+      "breathing": "Exhale up and inhale down.",
+      "form": "Keep ribs down and knees pointing ahead.",
+      "mistake": "Arching the lower back or letting knees splay.",
+      "safety": "Stop before back discomfort and adjust foot placement if hamstrings cramp.",
+      "steps": [
+        {
+          "number": 1,
+          "asset": "exercises/bridge/step_01.webp",
+          "title": "Setup",
+          "instruction": "Lie on your back with knees bent, feet flat and roughly hip-width apart, arms resting at your sides.",
+          "description": "Glute Bridge, setup. Lie on your back with knees bent, feet flat and roughly hip-width apart, arms resting at your sides."
+        },
+        {
+          "number": 2,
+          "asset": "exercises/bridge/step_02.webp",
+          "title": "Movement",
+          "instruction": "Press into your feet and lift hips until shoulders, hips, and knees align. Lower slowly.",
+          "description": "Glute Bridge, movement. Press into your feet and lift hips until shoulders, hips, and knees align. Lower slowly."
+        }
+      ]
+    },
+    {
+      "id": "hip_flexor",
+      "name": "Hip Flexor Stretch",
+      "primary": [
+        "Glutes"
+      ],
+      "secondary": [
+        "Core",
+        "Quadriceps"
+      ],
+      "equipment": "Mat",
+      "difficulty": "Beginner",
+      "type": "STRETCH",
+      "rest": 0,
+      "unit": "sec per side",
+      "breathing": "Take slow, relaxed breaths throughout.",
+      "form": "Keep your trunk upright and avoid twisting.",
+      "mistake": "Leaning backward or pushing into sharp discomfort.",
+      "safety": "Pad the kneeling knee or use support for balance.",
+      "steps": [
+        {
+          "number": 1,
+          "asset": "exercises/hip_flexor/step_01.webp",
+          "title": "Setup",
+          "instruction": "Kneel on one knee with the opposite foot in front. Gently tuck your pelvis and contract the glute on the kneeling side.",
+          "description": "Hip Flexor Stretch, setup. Kneel on one knee with the opposite foot in front. Gently tuck your pelvis and contract the glute on the kneeling side."
+        },
+        {
+          "number": 2,
+          "asset": "exercises/hip_flexor/step_02.webp",
+          "title": "Movement",
+          "instruction": "Shift your pelvis forward slightly until there is mild tension in the front of the rear hip. Hold, then swap sides.",
+          "description": "Hip Flexor Stretch, movement. Shift your pelvis forward slightly until there is mild tension in the front of the rear hip. Hold, then swap sides."
+        }
+      ]
+    },
+    {
+      "id": "blade_squeeze",
+      "name": "Shoulder Blade Squeeze",
+      "primary": [
+        "Middle back",
+        "Upper back"
+      ],
+      "secondary": [
+        "Rear shoulders"
+      ],
+      "equipment": "None",
+      "difficulty": "Beginner",
+      "type": "MOBILITY",
+      "rest": 0,
+      "unit": "reps",
+      "breathing": "Exhale into the squeeze and inhale to release.",
+      "form": "Keep your chin level and collarbones wide.",
+      "mistake": "Shrugging upward or extending the lower back.",
+      "safety": "Use gentle effort without forcing the shoulder blades together.",
+      "steps": [
+        {
+          "number": 1,
+          "asset": "exercises/blade_squeeze/step_01.webp",
+          "title": "Setup",
+          "instruction": "Stand or sit tall with elbows loosely bent by your sides and shoulders relaxed.",
+          "description": "Shoulder Blade Squeeze, setup. Stand or sit tall with elbows loosely bent by your sides and shoulders relaxed."
+        },
+        {
+          "number": 2,
+          "asset": "exercises/blade_squeeze/step_02.webp",
+          "title": "Movement",
+          "instruction": "Gently draw the shoulder blades toward one another, pause, and release fully.",
+          "description": "Shoulder Blade Squeeze, movement. Gently draw the shoulder blades toward one another, pause, and release fully."
+        }
+      ]
+    },
+    {
+      "id": "doorway",
+      "name": "Doorway Chest Stretch",
+      "primary": [
+        "Chest"
+      ],
+      "secondary": [
+        "Front shoulders"
+      ],
+      "equipment": "Doorway",
+      "difficulty": "Beginner",
+      "type": "STRETCH",
+      "rest": 0,
+      "unit": "sec per side",
+      "breathing": "Breathe steadily while holding.",
+      "form": "Avoid twisting the torso away from the supported arm.",
+      "mistake": "Forcing the shoulder behind the torso or lifting the elbow too high.",
+      "safety": "Back off at any pinching or tingling.",
+      "steps": [
+        {
+          "number": 1,
+          "asset": "exercises/doorway/step_01.webp",
+          "title": "Setup",
+          "instruction": "Place one forearm on a stable doorframe, elbow at or just below shoulder height. Place one foot ahead of the other.",
+          "description": "Doorway Chest Stretch, setup. Place one forearm on a stable doorframe, elbow at or just below shoulder height. Place one foot ahead of the other."
+        },
+        {
+          "number": 2,
+          "asset": "exercises/doorway/step_02.webp",
+          "title": "Movement",
+          "instruction": "Shift forward until your chest gently stretches. Keep ribs over pelvis, then change sides.",
+          "description": "Doorway Chest Stretch, movement. Shift forward until your chest gently stretches. Keep ribs over pelvis, then change sides."
+        }
+      ]
+    },
+    {
+      "id": "walking_break",
+      "name": "Short Walking Break",
+      "primary": [
+        "Cardio",
+        "Full body"
+      ],
+      "secondary": [
+        "Calves"
+      ],
+      "equipment": "None",
+      "difficulty": "Beginner",
+      "type": "CARDIO",
+      "rest": 0,
+      "unit": "sec",
+      "breathing": "Keep a comfortable conversational breath.",
+      "form": "Look ahead and keep your steps even.",
+      "mistake": "Starting with a rush after sitting for a long period.",
+      "safety": "Avoid slippery surfaces and clear floor obstacles.",
+      "steps": [
+        {
+          "number": 1,
+          "asset": "exercises/walking_break/step_01.webp",
+          "title": "Begin walking",
+          "instruction": "Stand up from your desk and find a clear hallway or open route.",
+          "description": "Short Walking Break, begin walking. Stand up from your desk and find a clear hallway or open route."
+        },
+        {
+          "number": 2,
+          "asset": "exercises/walking_break/step_02.webp",
+          "title": "Transfer your weight",
+          "instruction": "Walk at an easy pace, changing your position and letting your arms swing freely.",
+          "description": "Short Walking Break, transfer your weight. Walk at an easy pace, changing your position and letting your arms swing freely."
+        }
+      ]
+    },
+    {
+      "id": "treadmill_warm_up",
+      "name": "Pre-workout Treadmill",
+      "primary": [
+        "Cardio"
+      ],
+      "secondary": [
+        "Calves",
+        "Quadriceps"
+      ],
+      "equipment": "Treadmill",
+      "difficulty": "Beginner",
+      "type": "CARDIO",
+      "rest": 0,
+      "unit": "sec",
+      "breathing": "Breathe easily throughout the walk.",
+      "form": "Stay centered over the belt and look forward.",
+      "mistake": "Starting too fast or stepping onto a moving belt.",
+      "safety": "Hold the rails when mounting or dismounting and stop the belt first.",
+      "steps": [
+        {
+          "number": 1,
+          "asset": "exercises/treadmill_warm_up/step_01.webp",
+          "title": "Start at low speed",
+          "instruction": "Attach the safety clip before starting. Stand in the middle of the belt and start at a comfortable slow pace.",
+          "description": "Pre-workout Treadmill, start at low speed. Attach the safety clip before starting. Stand in the middle of the belt and start at a comfortable slow pace."
+        },
+        {
+          "number": 2,
+          "asset": "exercises/treadmill_warm_up/step_02.webp",
+          "title": "Settle into your stride",
+          "instruction": "Settle into an easy walk with short steps and shoulders relaxed. Use 4–5 km/h and 0–2% incline if comfortable.",
+          "description": "Pre-workout Treadmill, settle into your stride. Settle into an easy walk with short steps and shoulders relaxed. Use 4–5 km/h and 0–2% incline if comfortable."
+        }
+      ]
+    },
+    {
+      "id": "treadmill_cool_down",
+      "name": "Post-workout Treadmill",
+      "primary": [
+        "Cardio"
+      ],
+      "secondary": [
+        "Calves",
+        "Glutes"
+      ],
+      "equipment": "Treadmill",
+      "difficulty": "Beginner",
+      "type": "CARDIO",
+      "rest": 0,
+      "unit": "sec",
+      "breathing": "Breathe steadily and keep a pace that feels manageable after lifting.",
+      "form": "Use a natural stride and adjust the incline if you need the rails continuously.",
+      "mistake": "Increasing the incline above what you can comfortably walk.",
+      "safety": "Stop the belt completely before stepping off.",
+      "steps": [
+        {
+          "number": 1,
+          "asset": "exercises/treadmill_cool_down/step_01.webp",
+          "title": "Begin the cooldown",
+          "instruction": "Attach the safety clip and start the belt slowly with a comfortable walking posture.",
+          "description": "Post-workout Treadmill, begin the cooldown. Attach the safety clip and start the belt slowly with a comfortable walking posture."
+        },
+        {
+          "number": 2,
+          "asset": "exercises/treadmill_cool_down/step_02.webp",
+          "title": "Continue at an easy pace",
+          "instruction": "If comfortable, walk at 4.5–5.5 km/h and 2–5% incline. Ease the speed and grade down toward the end.",
+          "description": "Post-workout Treadmill, continue at an easy pace. If comfortable, walk at 4.5–5.5 km/h and 2–5% incline. Ease the speed and grade down toward the end."
+        }
+      ]
+    }
+  ],
+  "plans": [
+    {
+      "day": 1,
+      "title": "Legs A",
+      "muscles": "Quadriceps, calves and abs",
+      "exercises": [
+        {
+          "exerciseId": "squat",
+          "sets": 3,
+          "low": 8,
+          "high": 10
+        },
+        {
+          "exerciseId": "leg_press",
+          "sets": 3,
+          "low": 10,
+          "high": 12
+        },
+        {
+          "exerciseId": "leg_extension",
+          "sets": 3,
+          "low": 12,
+          "high": 15
+        },
+        {
+          "exerciseId": "seated_curl",
+          "sets": 3,
+          "low": 12,
+          "high": 12
+        },
+        {
+          "exerciseId": "standing_calf",
+          "sets": 3,
+          "low": 15,
+          "high": 20
+        },
+        {
+          "exerciseId": "crunch",
+          "sets": 3,
+          "low": 15,
+          "high": 15
+        },
+        {
+          "exerciseId": "plank",
+          "sets": 2,
+          "low": 30,
+          "high": 45
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "title": "Push A",
+      "muscles": "Chest, shoulders and triceps",
+      "exercises": [
+        {
+          "exerciseId": "bench",
+          "sets": 3,
+          "low": 8,
+          "high": 10
+        },
+        {
+          "exerciseId": "incline_db",
+          "sets": 3,
+          "low": 10,
+          "high": 12
+        },
+        {
+          "exerciseId": "cable_fly",
+          "sets": 2,
+          "low": 12,
+          "high": 15
+        },
+        {
+          "exerciseId": "shoulder_press",
+          "sets": 2,
+          "low": 10,
+          "high": 12
+        },
+        {
+          "exerciseId": "db_lateral",
+          "sets": 3,
+          "low": 15,
+          "high": 15
+        },
+        {
+          "exerciseId": "rope_push",
+          "sets": 3,
+          "low": 12,
+          "high": 12
+        },
+        {
+          "exerciseId": "overhead_triceps",
+          "sets": 2,
+          "low": 12,
+          "high": 12
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "title": "Pull A",
+      "muscles": "Back, biceps and forearms",
+      "exercises": [
+        {
+          "exerciseId": "lat_wide",
+          "sets": 3,
+          "low": 12,
+          "high": 12
+        },
+        {
+          "exerciseId": "cable_row",
+          "sets": 3,
+          "low": 12,
+          "high": 12
+        },
+        {
+          "exerciseId": "db_row",
+          "sets": 3,
+          "low": 10,
+          "high": 10
+        },
+        {
+          "exerciseId": "face_pull",
+          "sets": 3,
+          "low": 15,
+          "high": 15
+        },
+        {
+          "exerciseId": "ez_curl",
+          "sets": 3,
+          "low": 12,
+          "high": 12
+        },
+        {
+          "exerciseId": "hammer",
+          "sets": 2,
+          "low": 12,
+          "high": 12
+        },
+        {
+          "exerciseId": "wrist_curl",
+          "sets": 2,
+          "low": 15,
+          "high": 15
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "title": "Legs B",
+      "muscles": "Hamstrings, glutes, lower back and abs",
+      "exercises": [
+        {
+          "exerciseId": "rdl",
+          "sets": 3,
+          "low": 8,
+          "high": 10
+        },
+        {
+          "exerciseId": "split_squat",
+          "sets": 3,
+          "low": 10,
+          "high": 10
+        },
+        {
+          "exerciseId": "hip_thrust",
+          "sets": 3,
+          "low": 12,
+          "high": 12
+        },
+        {
+          "exerciseId": "lying_curl",
+          "sets": 2,
+          "low": 12,
+          "high": 12
+        },
+        {
+          "exerciseId": "seated_calf",
+          "sets": 3,
+          "low": 20,
+          "high": 20
+        },
+        {
+          "exerciseId": "back_extension",
+          "sets": 2,
+          "low": 12,
+          "high": 12
+        },
+        {
+          "exerciseId": "knee_raise",
+          "sets": 3,
+          "low": 12,
+          "high": 12
+        },
+        {
+          "exerciseId": "bird_dog",
+          "sets": 2,
+          "low": 10,
+          "high": 10
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "title": "Push B",
+      "muscles": "Upper chest, shoulders and triceps",
+      "exercises": [
+        {
+          "exerciseId": "incline_bench",
+          "sets": 3,
+          "low": 10,
+          "high": 10
+        },
+        {
+          "exerciseId": "machine_press",
+          "sets": 3,
+          "low": 12,
+          "high": 12
+        },
+        {
+          "exerciseId": "pec_deck",
+          "sets": 2,
+          "low": 15,
+          "high": 15
+        },
+        {
+          "exerciseId": "shoulder_press",
+          "sets": 3,
+          "low": 10,
+          "high": 10
+        },
+        {
+          "exerciseId": "cable_lateral",
+          "sets": 3,
+          "low": 15,
+          "high": 15
+        },
+        {
+          "exerciseId": "assisted_dips",
+          "sets": 2,
+          "low": 10,
+          "high": 10
+        },
+        {
+          "exerciseId": "cable_push",
+          "sets": 2,
+          "low": 12,
+          "high": 12
+        }
+      ]
+    },
+    {
+      "day": 6,
+      "title": "Pull B",
+      "muscles": "Back, traps, biceps and forearms",
+      "exercises": [
+        {
+          "exerciseId": "lat_neutral",
+          "sets": 3,
+          "low": 12,
+          "high": 12
+        },
+        {
+          "exerciseId": "tbar",
+          "sets": 3,
+          "low": 10,
+          "high": 10
+        },
+        {
+          "exerciseId": "straight_arm",
+          "sets": 2,
+          "low": 12,
+          "high": 12
+        },
+        {
+          "exerciseId": "reverse_pec",
+          "sets": 3,
+          "low": 15,
+          "high": 15
+        },
+        {
+          "exerciseId": "shrug",
+          "sets": 3,
+          "low": 12,
+          "high": 12
+        },
+        {
+          "exerciseId": "preacher",
+          "sets": 3,
+          "low": 12,
+          "high": 12
+        },
+        {
+          "exerciseId": "reverse_curl",
+          "sets": 2,
+          "low": 15,
+          "high": 15
+        },
+        {
+          "exerciseId": "farmer",
+          "sets": 2,
+          "low": 30,
+          "high": 30
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "title": "Active recovery",
+      "muscles": "Walking, posture and mobility",
+      "exercises": [
+        {
+          "exerciseId": "walking",
+          "sets": 1,
+          "low": 1200,
+          "high": 1800
+        },
+        {
+          "exerciseId": "chin_tuck",
+          "sets": 2,
+          "low": 10,
+          "high": 10
+        },
+        {
+          "exerciseId": "wall_angel",
+          "sets": 2,
+          "low": 10,
+          "high": 10
+        },
+        {
+          "exerciseId": "cat_cow",
+          "sets": 2,
+          "low": 10,
+          "high": 10
+        },
+        {
+          "exerciseId": "bridge",
+          "sets": 2,
+          "low": 15,
+          "high": 15
+        },
+        {
+          "exerciseId": "bird_dog",
+          "sets": 2,
+          "low": 10,
+          "high": 10
+        },
+        {
+          "exerciseId": "hip_flexor",
+          "sets": 1,
+          "low": 30,
+          "high": 30
+        }
+      ]
+    }
+  ],
+  "mobility": [
+    {
+      "exerciseId": "chin_tuck",
+      "sets": 1,
+      "low": 10,
+      "high": 10
+    },
+    {
+      "exerciseId": "blade_squeeze",
+      "sets": 1,
+      "low": 10,
+      "high": 10
+    },
+    {
+      "exerciseId": "wall_angel",
+      "sets": 1,
+      "low": 10,
+      "high": 10
+    },
+    {
+      "exerciseId": "doorway",
+      "sets": 1,
+      "low": 20,
+      "high": 20
+    },
+    {
+      "exerciseId": "hip_flexor",
+      "sets": 1,
+      "low": 20,
+      "high": 20
+    },
+    {
+      "exerciseId": "bird_dog",
+      "sets": 1,
+      "low": 6,
+      "high": 6
+    },
+    {
+      "exerciseId": "cat_cow",
+      "sets": 1,
+      "low": 8,
+      "high": 8
+    },
+    {
+      "exerciseId": "bridge",
+      "sets": 1,
+      "low": 10,
+      "high": 10
+    },
+    {
+      "exerciseId": "walking_break",
+      "sets": 1,
+      "low": 120,
+      "high": 120
+    }
+  ]
+}
